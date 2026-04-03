@@ -1,0 +1,6 @@
+{
+  "nexus_dir": "~/ansible/nexus-system/nexus",
+  "nexus_ui_dir": "~/ansible/nexus-system/nexus-ui",
+  "nexus_repo": "automation-nexus/nexus",
+  "nexus_ui_repo": "automation-nexus/nexus-ui"
+}
