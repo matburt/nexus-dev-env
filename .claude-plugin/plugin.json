@@ -5,6 +5,7 @@
   "author": {
     "name": "Matthew Jones"
   },
+  "repository": "https://github.com/matburt/nexus-dev-env",
   "license": "MIT",
   "keywords": ["nexus", "dev-environment", "multi-repo"]
 }

@@ -1,0 +1,23 @@
+{
+  "name": "matburt-nexus-dev-env",
+  "owner": {
+    "name": "Matthew Jones"
+  },
+  "metadata": {
+    "description": "Development environment management for the Nexus multi-repo project."
+  },
+  "plugins": [
+    {
+      "name": "nexus-dev-env",
+      "source": {
+        "source": "github",
+        "repo": "matburt/nexus-dev-env"
+      },
+      "description": "Development environment management for the Nexus multi-repo project. Finds PRs across backend and frontend repos for a workstream and brings up a fully configured dev environment.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Matthew Jones"
+      }
+    }
+  ]
+}
