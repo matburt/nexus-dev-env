@@ -41,13 +41,11 @@ The `nexus_repo` and `nexus_ui_repo` fields are also optional — the skill will
 
 ## Installation
 
-Clone this repo and reference it as a plugin:
-
 ```bash
-claude plugin install /path/to/nexus-dev-env
+git clone git@github.com:matburt/nexus-dev-env.git
+claude plugin marketplace add $(pwd)/nexus-dev-env
+claude plugin install nexus-dev-env
 ```
-
-Or add it to your `.claude/settings.json`.
 
 ## Service URLs
 
